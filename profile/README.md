@@ -3,9 +3,7 @@
 **Medents** is an ecosystem for a dental clinic, including:  
 * Client website (Nuxt 4);  
 * Internal services (FastAPI, integrations);  
-* Infrastructure and healthcare process automation.  
-
-[medents.ru](https://medents.ru)
+* Infrastructure and healthcare process automation.
 
 ---
 
